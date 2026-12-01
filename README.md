@@ -1,70 +1,94 @@
-# CodeIgniter 4 Application Starter
+# 🎬 Kineverse
+### Web-Based Multimedia Information System
 
-## What is CodeIgniter?
+Kineverse is a web-based multimedia information system developed to provide an interactive platform for exploring and discovering movies and television series from various entertainment categories.
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+## 📖 About The Project
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+Kineverse is designed as a multimedia catalog website that presents movie and television information in an organized and visually appealing interface.
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+Users can explore different entertainment categories, browse movie posters, view featured titles, and search for specific movies or series using the available search functionality.
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+The project focuses on combining multimedia content presentation with a user-friendly web interface.
 
-## Installation & updates
+## ✨ Features
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+- **Featured Content** — Highlights selected movies and series.
+- **Movie Catalog** — Displays movie and television posters in an organized layout.
+- **Category Navigation** — Browse content by entertainment category.
+- **Search Functionality** — Search for movies and series.
+- **Live Search Preview** — Displays matching content while typing.
+- **Responsive Interface** — Designed to adapt to different screen sizes.
+- **Interactive UI** — Modern visual elements and navigation interactions.
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+## 🎭 Categories
 
-## Setup
+- Anime
+- Korean Drama
+- Chinese Drama
+- Japanese Drama
+- Hollywood
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+## 🛠️ Technologies Used
 
-## Important Change with index.php
+- PHP
+- CodeIgniter 4
+- HTML5
+- CSS3
+- JavaScript
+- MySQL (if implemented)
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+## 📂 Project Structure
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+```text
+app/            Application logic, controllers, and views
+public/         Public assets and application entry point
+tests/          Application tests
+writable/       Cache, logs, and writable application files
+screenshots/    Website screenshots
+```
 
-**Please** read the user guide for a better explanation of how CI4 works!
+## 🚀 Installation
 
-## Repository Management
+1. Clone this repository:
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+   ```bash
+   git clone https://github.com/USERNAME/Kineverse.git
+   ```
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+2. Enter the project directory:
 
-## Server Requirements
+   ```bash
+   cd Kineverse
+   ```
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+3. Install dependencies:
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+   ```bash
+   composer install
+   ```
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+4. Configure the environment file using `.env.example` as a reference.
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+5. Configure your database connection if the project uses MySQL.
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
-"# Kineverse" 
+6. Run the application using Laragon or the CodeIgniter development server:
+
+   ```bash
+   php spark serve
+   ```
+
+## 📸 Screenshots
+
+Website screenshots will be added here to showcase the Kineverse interface and its features.
+
+## 🎓 Project Information
+
+**Project Name:** Kineverse  
+**Project Type:** Web-Based Multimedia Information System  
+**Framework:** CodeIgniter 4  
+**Purpose:** Multimedia web development project
+
+---
+
+Developed as part of a multimedia system development project.
